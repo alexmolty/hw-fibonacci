@@ -1,0 +1,16 @@
+{
+  "name": "02-hw-fibonacci",
+  "version": "1.0.0",
+  "main": "",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "jest": "^30.2.0"
+  },
+  "type": "module"
+}
